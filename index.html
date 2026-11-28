@@ -150,6 +150,10 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-si
 .news summary{cursor:pointer;font-weight:600}
 .news p{margin:6px 0 0;line-height:1.5}
 .news .newsnote{color:#6b6257;font-size:.86rem}
+.paidhead{margin:30px 0 2px;padding-top:14px;border-top:2px solid var(--brass)}
+.paidhead h2{margin:0;font-size:16px;color:var(--brass)}
+.paidhead p{margin:4px 0 6px;font-size:13px;color:var(--ink-3)}
+.counts .pcount{color:var(--brass)}
 .card .paidb{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;border:1px solid var(--brass);color:var(--brass);font-size:.68rem;font-weight:700;letter-spacing:.04em;vertical-align:middle}
 .fsep{display:inline-block;width:1px;height:18px;background:var(--line);margin:0 4px;vertical-align:middle}
 .card .new{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:#c8102e;color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.04em;vertical-align:middle}
@@ -199,7 +203,7 @@ const UI = {
      grade:g=>g+'등급', U:'미확정',
      legend:{S:'공개 무대. 누구나 치고, 청중과 유동인구가 항상 있습니다.',A:'자유 연주. 앉아서 치면 됩니다.',B:'조건부. 직원에게 물어보면 대체로 됩니다.',C:'연주자용 피아노. 직원에게 물어본 적은 없지만, 물어보면 될지도 모릅니다.',U:'미확정. 피아노가 있다는 제보는 있으나 아직 확인하지 못했습니다.'},
      plotnote:'구역은 대략적인 위치 순으로 놓았습니다. 눌린 건반 하나가 피아노 한 대, 색은 등급입니다. 구역을 누르면 그 구역만 보이고, 다시 누르면 풀립니다.',
-     pFree:'무료만', pPaid:'유료만', pBadge:'유료', all:'전체', allR:'전 지역 보기', bkk:'방콕', chon:'촌부리·파타야', seen:'최근 확인 ', noyear:'확인 연도 없음', map:'구글맵', photo:'사진:', contrib:'공헌자:', gword:{S:'공개 무대',A:'자유 연주',B:'물어보고 연주',C:'물어보면 될지도',U:'미확정'}, search:'장소·지역 검색', none:'조건에 맞는 곳이 없습니다. 필터를 풀어 보세요.', results:n=>n+'곳', report:'피아노 제보', call:'신규 피아노 장소 제보는 언제든 환영입니다! 제보자는 페이지 공헌자로 등재됩니다.', ch:'공헌자', cp:'이 지도에 장소를 알려 주신 분들입니다. 제보하시면 이름이 여기에 올라갑니다.',
+     pFree:'무료만', pPaid:'유료만', pBadge:'유료', pHead:'유료 · 돈 내고 치는 곳', pNote:'아래는 시간제 연습실·회원제처럼 요금을 내야 칠 수 있는 곳입니다. 위의 무료 피아노와 따로 모았습니다.', all:'전체', allR:'전 지역 보기', bkk:'방콕', chon:'촌부리·파타야', seen:'최근 확인 ', noyear:'확인 연도 없음', map:'구글맵', photo:'사진:', contrib:'공헌자:', gword:{S:'공개 무대',A:'자유 연주',B:'물어보고 연주',C:'물어보면 될지도',U:'미확정'}, search:'장소·지역 검색', none:'조건에 맞는 곳이 없습니다. 필터를 풀어 보세요.', results:n=>n+'곳', report:'피아노 제보', call:'신규 피아노 장소 제보는 언제든 환영입니다! 제보자는 페이지 공헌자로 등재됩니다.', ch:'공헌자', cp:'이 지도에 장소를 알려 주신 분들입니다. 제보하시면 이름이 여기에 올라갑니다.',
      f1:'등급은 사진 판정과 리뷰, 연주자 제보를 합쳐 매겼고 근거 연도는 마지막으로 피아노가 확인된 해입니다. 피아노는 치워지기도 하니 가기 전에 한 번 더 확인하세요.',
      f2:'다녀오셨으면 사진 한 장 보내 주세요. 등급을 갱신해 다음 연주자에게 전합니다. 새 장소 제보도 환영합니다.', f3:'제보와 연주 영상은 인스타그램 <a href="https://instagram.com/doc_isu" target="_blank" rel="noopener">@doc_isu</a> DM으로.', f4:'인스타그램을 안 쓰시면 LINE으로 보내 주세요. QR을 스캔하면 친구 추가됩니다.'},
  en:{h1:'Here is where the pianos are. <em>Pianists, go spread love and peace.</em>',
@@ -207,7 +211,7 @@ const UI = {
      grade:g=>'Grade '+g, U:'Unverified',
      legend:{S:'Public stage. Anyone can play, and there is always a crowd passing by.',A:'Free to play. Just sit down.',B:'Conditional. Ask the staff; usually fine.',C:'A performer\'s piano. Nobody has asked the staff yet, but asking might work.',U:'Unverified. Reported to have a piano, not yet confirmed.'},
      plotnote:'Zones are laid out roughly by location. Each pressed key is one piano, colour is the grade. Tap a zone to show only that zone; tap again to clear.',
-     pFree:'Free only', pPaid:'Paid only', pBadge:'PAID', all:'All', allR:'Show all areas', bkk:'Bangkok', chon:'Chonburi · Pattaya', seen:'last confirmed ', noyear:'no dated evidence', map:'Google Maps', photo:'Photo:', contrib:'Contributor:', gword:{S:'Public stage',A:'Free to play',B:'Ask, then play',C:'Maybe, if you ask',U:'Unverified'}, search:'Search places or areas', none:'Nothing matches these filters. Try clearing them.', results:n=>n+' places', report:'Report a piano', call:'New piano spots are always welcome! Everyone who reports one is listed as a contributor to this page.', ch:'Contributors', cp:'The people who told us about a piano. Report one and your name goes here.',
+     pFree:'Free only', pPaid:'Paid only', pBadge:'PAID', pHead:'Paid · places you pay to play', pNote:'Below are hourly practice rooms and memberships where you pay to play, kept apart from the free pianos above.', all:'All', allR:'Show all areas', bkk:'Bangkok', chon:'Chonburi · Pattaya', seen:'last confirmed ', noyear:'no dated evidence', map:'Google Maps', photo:'Photo:', contrib:'Contributor:', gword:{S:'Public stage',A:'Free to play',B:'Ask, then play',C:'Maybe, if you ask',U:'Unverified'}, search:'Search places or areas', none:'Nothing matches these filters. Try clearing them.', results:n=>n+' places', report:'Report a piano', call:'New piano spots are always welcome! Everyone who reports one is listed as a contributor to this page.', ch:'Contributors', cp:'The people who told us about a piano. Report one and your name goes here.',
      f1:'Grades combine photo checks, reviews and reports from pianists. The year is when the piano was last confirmed. Pianos get moved, so check once more before you go.',
      f2:'Played one? Send a photo. The grade gets updated and passed on to the next pianist. New spots are welcome too.', f3:'Reports and videos: DM <a href="https://instagram.com/doc_isu" target="_blank" rel="noopener">@doc_isu</a> on Instagram.', f4:'Not on Instagram? Send it on LINE. Scan the QR to add me.'},
  th:{h1:'นี่คือที่ที่มีเปียโน <em>นักเปียโนทั้งหลาย ไปส่งต่อความรักและสันติภาพกันเถอะ</em>',
@@ -215,7 +219,7 @@ const UI = {
      grade:g=>'เกรด '+g, U:'ยังไม่ยืนยัน',
      legend:{S:'เวทีสาธารณะ ใครก็เล่นได้ และมีคนเดินผ่านฟังตลอด',A:'เล่นได้อิสระ นั่งลงเล่นได้เลย',B:'มีเงื่อนไข ถามพนักงานก่อน ส่วนใหญ่ได้',C:'เปียโนของนักดนตรี ยังไม่มีใครถามพนักงาน แต่ลองถามดูอาจได้',U:'ยังไม่ยืนยัน มีคนบอกว่ามีเปียโน แต่ยังไม่ได้ไปเช็ก'},
      plotnote:'โซนเรียงตามตำแหน่งโดยประมาณ คีย์ที่ถูกกดหนึ่งคีย์คือเปียโนหนึ่งหลัง สีคือเกรด แตะโซนเพื่อดูเฉพาะโซนนั้น แตะอีกครั้งเพื่อยกเลิก',
-     pFree:'ฟรีเท่านั้น', pPaid:'เสียเงินเท่านั้น', pBadge:'เสียเงิน', all:'ทั้งหมด', allR:'ดูทุกพื้นที่', bkk:'กรุงเทพฯ', chon:'ชลบุรี · พัทยา', seen:'ยืนยันล่าสุด ', noyear:'ไม่มีปีอ้างอิง', map:'Google Maps', photo:'ภาพ:', contrib:'ผู้ร่วมสนับสนุน:', gword:{S:'เวทีสาธารณะ',A:'เล่นได้อิสระ',B:'ถามก่อนเล่น',C:'ลองถามดู',U:'ยังไม่ยืนยัน'}, search:'ค้นหาสถานที่หรือย่าน', none:'ไม่มีที่ตรงกับตัวกรอง ลองล้างตัวกรองดู', results:n=>n+' แห่ง', report:'แจ้งเปียโน', call:'ยินดีรับแจ้งเปียโนที่ใหม่ตลอดเวลา! ผู้แจ้งจะได้ขึ้นชื่อเป็นผู้ร่วมสนับสนุนของเพจนี้', ch:'ผู้ร่วมสนับสนุน', cp:'ผู้ที่บอกเราว่าที่ไหนมีเปียโน แจ้งมาแล้วชื่อคุณจะอยู่ตรงนี้',
+     pFree:'ฟรีเท่านั้น', pPaid:'เสียเงินเท่านั้น', pBadge:'เสียเงิน', pHead:'เสียเงิน · ที่ที่ต้องจ่ายค่าเล่น', pNote:'ด้านล่างคือห้องซ้อมรายชั่วโมงและแบบสมาชิกที่ต้องจ่ายเงินจึงจะเล่นได้ แยกไว้ต่างหากจากเปียโนฟรีด้านบน', all:'ทั้งหมด', allR:'ดูทุกพื้นที่', bkk:'กรุงเทพฯ', chon:'ชลบุรี · พัทยา', seen:'ยืนยันล่าสุด ', noyear:'ไม่มีปีอ้างอิง', map:'Google Maps', photo:'ภาพ:', contrib:'ผู้ร่วมสนับสนุน:', gword:{S:'เวทีสาธารณะ',A:'เล่นได้อิสระ',B:'ถามก่อนเล่น',C:'ลองถามดู',U:'ยังไม่ยืนยัน'}, search:'ค้นหาสถานที่หรือย่าน', none:'ไม่มีที่ตรงกับตัวกรอง ลองล้างตัวกรองดู', results:n=>n+' แห่ง', report:'แจ้งเปียโน', call:'ยินดีรับแจ้งเปียโนที่ใหม่ตลอดเวลา! ผู้แจ้งจะได้ขึ้นชื่อเป็นผู้ร่วมสนับสนุนของเพจนี้', ch:'ผู้ร่วมสนับสนุน', cp:'ผู้ที่บอกเราว่าที่ไหนมีเปียโน แจ้งมาแล้วชื่อคุณจะอยู่ตรงนี้',
      f1:'เกรดมาจากการดูรูป รีวิว และรายงานจากนักเปียโน ปีคือปีล่าสุดที่ยืนยันว่ามีเปียโน เปียโนอาจถูกย้ายได้ ก่อนไปเช็กอีกครั้ง',
      f2:'ไปเล่นมาแล้ว ส่งรูปมาสักรูป เกรดจะถูกอัปเดตและส่งต่อให้นักเปียโนคนถัดไป แนะนำที่ใหม่ก็ยินดี', f3:'ส่งรูปหรือคลิปมาทาง DM อินสตาแกรม <a href="https://instagram.com/doc_isu" target="_blank" rel="noopener">@doc_isu</a>', f4:'ไม่ใช้อินสตาแกรม ส่งทาง LINE ได้ สแกน QR เพื่อเพิ่มเพื่อน'},
  zh:{h1:'这里有钢琴。<em>弹琴的人，去传递爱与和平吧。</em>',
@@ -223,7 +227,7 @@ const UI = {
      grade:g=>g+'级', U:'待确认',
      legend:{S:'公共舞台。任何人都能弹，随时都有听众和人流。',A:'自由弹奏。坐下就能弹。',B:'有条件。问一下工作人员，通常可以。',C:'演奏者专用钢琴。还没人问过工作人员，但问一下也许可以。',U:'待确认。有人说有钢琴，尚未核实。'},
      plotnote:'分区按大致位置排列。每一个按下的琴键代表一架钢琴，颜色代表等级。点分区只看该区，再点一次取消。',
-     pFree:'仅免费', pPaid:'仅收费', pBadge:'收费', all:'全部', allR:'查看所有区域', bkk:'曼谷', chon:'春武里 · 芭提雅', seen:'最近确认 ', noyear:'无确认年份', map:'Google 地图', photo:'照片：', contrib:'贡献者：', gword:{S:'公共舞台',A:'自由弹奏',B:'先问再弹',C:'问问也许可以',U:'待确认'}, search:'搜索地点或区域', none:'没有符合条件的地点，试试清除筛选。', results:n=>n+' 处', report:'报告钢琴', call:'随时欢迎报告新的钢琴地点！报告者将列为本页贡献者。', ch:'贡献者', cp:'告诉我们哪里有钢琴的人。报告一处，你的名字就会出现在这里。',
+     pFree:'仅免费', pPaid:'仅收费', pBadge:'收费', pHead:'收费 · 付费弹琴的地方', pNote:'以下是按小时练习室、会员制等需要付费才能弹的地方，与上面的免费钢琴分开列出。', all:'全部', allR:'查看所有区域', bkk:'曼谷', chon:'春武里 · 芭提雅', seen:'最近确认 ', noyear:'无确认年份', map:'Google 地图', photo:'照片：', contrib:'贡献者：', gword:{S:'公共舞台',A:'自由弹奏',B:'先问再弹',C:'问问也许可以',U:'待确认'}, search:'搜索地点或区域', none:'没有符合条件的地点，试试清除筛选。', results:n=>n+' 处', report:'报告钢琴', call:'随时欢迎报告新的钢琴地点！报告者将列为本页贡献者。', ch:'贡献者', cp:'告诉我们哪里有钢琴的人。报告一处，你的名字就会出现在这里。',
      f1:'等级综合了照片判断、评论和琴友反馈。年份是最近一次确认有钢琴的时间。钢琴可能会被移走，出发前请再确认一次。',
      f2:'弹过了？发一张照片来。等级会更新并传给下一位琴友。也欢迎报告新地点。', f3:'照片和视频请私信 Instagram <a href="https://instagram.com/doc_isu" target="_blank" rel="noopener">@doc_isu</a>。', f4:'不用 Instagram？也可以通过 LINE 发送。扫码添加好友。'},
  ja:{h1:'ピアノのある場所、教えます。<em>弾く人よ、愛と平和を広めよう。</em>',
@@ -231,7 +235,7 @@ const UI = {
      grade:g=>g+'ランク', U:'未確認',
      legend:{S:'公共のステージ。誰でも弾けて、聴衆と人通りが絶えません。',A:'自由に演奏。座って弾けばOK。',B:'条件付き。スタッフに聞けばだいたい大丈夫。',C:'演奏者用のピアノ。まだ誰もスタッフに聞いていませんが、聞けばいけるかも。',U:'未確認。ピアノがあるとの情報はあるが未検証。'},
      plotnote:'エリアはおおよその位置順。押された鍵盤1つがピアノ1台、色は等級。エリアを押すとそこだけ表示、もう一度押すと解除。',
-     pFree:'無料のみ', pPaid:'有料のみ', pBadge:'有料', all:'すべて', allR:'全エリアを表示', bkk:'バンコク', chon:'チョンブリー · パタヤ', seen:'最終確認 ', noyear:'確認年なし', map:'Google マップ', photo:'写真：', contrib:'協力者：', gword:{S:'公共のステージ',A:'自由に演奏',B:'聞いてから',C:'聞けばいけるかも',U:'未確認'}, search:'場所やエリアを検索', none:'条件に合う場所がありません。フィルターを解除してみてください。', results:n=>n+'件', report:'ピアノを報告', call:'新しいピアノの場所、いつでも歓迎！報告者はこのページの協力者として掲載されます。', ch:'協力者', cp:'ピアノの場所を教えてくれた人たち。報告すればあなたの名前もここに載ります。',
+     pFree:'無料のみ', pPaid:'有料のみ', pBadge:'有料', pHead:'有料 · お金を払って弾ける場所', pNote:'以下は時間貸し練習室や会員制など、料金を払って弾く場所です。上の無料ピアノとは分けて載せています。', all:'すべて', allR:'全エリアを表示', bkk:'バンコク', chon:'チョンブリー · パタヤ', seen:'最終確認 ', noyear:'確認年なし', map:'Google マップ', photo:'写真：', contrib:'協力者：', gword:{S:'公共のステージ',A:'自由に演奏',B:'聞いてから',C:'聞けばいけるかも',U:'未確認'}, search:'場所やエリアを検索', none:'条件に合う場所がありません。フィルターを解除してみてください。', results:n=>n+'件', report:'ピアノを報告', call:'新しいピアノの場所、いつでも歓迎！報告者はこのページの協力者として掲載されます。', ch:'協力者', cp:'ピアノの場所を教えてくれた人たち。報告すればあなたの名前もここに載ります。',
      f1:'等級は写真判定・レビュー・演奏者の報告を合わせたもの。年は最後にピアノが確認された年です。ピアノは撤去されることもあるので、行く前にもう一度確認を。',
      f2:'弾いてきた？写真を1枚送ってください。等級を更新して次の人に伝えます。新しい場所の報告も歓迎。', f3:'写真や動画は Instagram <a href="https://instagram.com/doc_isu" target="_blank" rel="noopener">@doc_isu</a> のDMへ。', f4:'Instagram を使わない方は LINE でどうぞ。QR を読み取ると友だち追加できます。'}
 };
@@ -401,6 +405,7 @@ const zoneOf = p => { const d=p[3].split("· ")[1]; const z=ZONES.find(z=>z[2].i
 const GL = {S:"S",A:"A",B:"B",C:"C",U:"?"};
 const q = s => document.querySelector(s);
 const isPaid = p => p[15]===1 || p[4]==="rent" || p[4]==="member";
+const paidOrder = A => [...A.filter(p=>!isPaid(p)), ...A.filter(isPaid)];   // 무료 먼저, 유료는 맨 밑
 const state = {grade:"all", paid:"all", zone:"all", lang:"th", q:"", view:"list", me:null, visits:null};  // 언제 열어도 태국어로 시작
 
 const linkify = t => t.replace(/@([A-Za-z0-9._]+)/g, (m,h)=>`<a href="https://www.instagram.com/${h}" target="_blank" rel="noopener">@${h}</a>`);
@@ -416,8 +421,8 @@ function renderText(){
   { const nu=NEWS.ui[state.lang]||NEWS.ui.en; const show=P.some(isNew); q("#news").hidden=!show; q("#newsh").textContent=nu.h; q("#newsb").textContent=nu.b; q("#newsn").textContent=nu.n; q("#newss").textContent=nu.s||""; }
   q("#f1").textContent=t.f1; q("#f2").textContent=t.f2; q("#f3").innerHTML=t.f3; q("#f4").textContent=t.f4;
   q("#legend").innerHTML=["S","A","B","C","U"].map(g=>`<li><span class="tag ${g}">${GL[g]}</span><span>${t.legend[g]}</span></li>`).join("");
-  const c={S:0,A:0,B:0,C:0,U:0}; P.forEach(p=>c[p[0]]++);
-  q("#counts").innerHTML=["S","A","B","C","U"].map(g=>`<button type="button" data-g="${g}"><b>${c[g]}</b>${g==="U"?t.U:t.grade(g)}</button>`).join("");
+  const c={S:0,A:0,B:0,C:0,U:0}; P.filter(p=>!isPaid(p)).forEach(p=>c[p[0]]++);
+  q("#counts").innerHTML=["S","A","B","C","U"].map(g=>`<button type="button" data-g="${g}"><b>${c[g]}</b>${g==="U"?t.U:t.grade(g)}</button>`).join("")+(P.some(isPaid)?`<button type="button" class="pcount" data-p="paid"><b>${P.filter(isPaid).length}</b>${t.pBadge}</button>`:"");
   q("#q").placeholder=t.search; q("#empty").textContent=t.none; q("#fab").textContent=t.report;
   const v=U2(); q("#seg").children[0].textContent=v.list; q("#seg").children[1].textContent=v.mapv; q("#near").textContent=v.near;
   if(state.visits) q("#counts").insertAdjacentHTML("beforeend",`<span class="vis"><b>${state.visits}</b>${v.visits}</span>`);
@@ -434,7 +439,7 @@ function renderFilters(){
 
 function renderList(){
   const t=u(), i=li();
-  q("#list").innerHTML = (state.me?[...P].sort((a,b)=>dist(a)-dist(b)):P).map(p=>`
+  q("#list").innerHTML = paidOrder(state.me?[...P].sort((a,b)=>dist(a)-dist(b)):P).map((p,k,A)=>(isPaid(p)&&(k===0||!isPaid(A[k-1]))?`<div class="paidhead" id="paidhead"><h2>${t.pHead}</h2><p>${t.pNote}</p></div>`:"")+`
   <article class="card" id="c${P.indexOf(p)}" data-g="${p[0]}" data-new="${isNew(p)?1:0}" data-z="${zoneOf(p)}" data-paid="${isPaid(p)?1:0}" data-s="${[p[1],p[2],p[3],ZONES.find(z=>z[0]===zoneOf(p))[1].join(" "),T[p[4]].join(" "),p[9].join(" ")].join(" ").toLowerCase().replace(/"/g,"")}">
     <span class="tag ${p[0]}">${GL[p[0]]}</span>
     <div>
@@ -452,6 +457,7 @@ function applyFilter(){
   const needle=state.q.trim().toLowerCase();
   const ok=el=>(state.grade==="all"||(state.grade==="new"?el.dataset.new==="1":el.dataset.g===state.grade))&&(state.zone==="all"||el.dataset.z===state.zone)&&(!needle||el.dataset.s.includes(needle))&&(state.paid==="all"||(el.dataset.paid==="1")===(state.paid==="paid"));
   let shown=0; document.querySelectorAll(".card").forEach(el=>{ const v=ok(el); el.classList.toggle("hide",!v); if(v) shown++; });
+  const ph=q("#paidhead"); if(ph) ph.hidden=!document.querySelector('.card[data-paid="1"]:not(.hide)');
   q("#empty").hidden = shown>0; q("#rcount").textContent=u().results(shown);
   const zr=q(".zreset"); if(zr){ zr.hidden = state.zone==="all"; }
   renderMarkers();
@@ -466,7 +472,7 @@ function renderZones(){
   const KW=10, H=40;
   const blackAfter=[0,1,3,4,5];               // 옥타브 안에서 검은건반이 붙는 흰건반 자리 (C D F G A)
   q("#zones").innerHTML = ZONES.map(z=>{
-    const pts=P.filter(p=>zoneOf(p)===z[0]).sort((a,b)=>order[a[0]]-order[b[0]]);
+    const pts=P.filter(p=>zoneOf(p)===z[0]&&!isPaid(p)).sort((a,b)=>order[a[0]]-order[b[0]]);
     const WHITES=Math.max(14, Math.ceil(pts.length/7)*7);   // 기본 2옥타브, 장소가 넘치면 옥타브 단위로 늘림
     let k="";
     for(let w=0; w<WHITES; w++){
@@ -509,7 +515,7 @@ function popupHtml(p){
 function renderMarkers(){
   if(!map) return; layer.clearLayers();
   const rank={U:0,C:1,B:2,A:3,S:4};                     // 나중에 그린 핀이 위로 — S가 맨 위
-  visible().sort((a,b)=>rank[a[0]]-rank[b[0]]).forEach(p=>L.circleMarker([p[7],p[8]],{
+  visible().sort((a,b)=>(isPaid(b)-isPaid(a))||rank[a[0]]-rank[b[0]]).forEach(p=>L.circleMarker([p[7],p[8]],isPaid(p)?{radius:5,color:"#9A742A",weight:1.5,fillColor:"#fff",fillOpacity:.9}:{
     radius:p[0]==="S"?10:p[0]==="U"?6:8, color:"#fff", weight:2, fillColor:GCOL[p[0]], fillOpacity:p[0]==="U"?.6:.95
   }).bindPopup(()=>popupHtml(p),{maxWidth:260}).addTo(layer));
   if(state.me) L.circleMarker([state.me.lat,state.me.lng],{radius:7,color:"#fff",weight:3,fillColor:"#2B6CB0",fillOpacity:1}).addTo(layer);
@@ -566,7 +572,7 @@ function renderAll(){ renderText(); renderFilters(); renderZones(); renderList()
 q("#lang").onclick=e=>{ const b=e.target.closest("button"); if(!b) return; state.lang=b.dataset.l; renderAll(); };
 q("#filters").onclick=e=>{ const b=e.target.closest(".chip"); if(!b) return; if(b.dataset.k==="paid"&&state.paid===b.dataset.v) state.paid="all"; else state[b.dataset.k]=b.dataset.v; if(b.dataset.k==="grade"&&b.dataset.v==="all"){ state.zone="all"; state.paid="all"; } renderFilters(); applyFilter(); };
 q("#q").oninput=e=>{ state.q=e.target.value; applyFilter(); };
-q("#counts").onclick=e=>{ const b=e.target.closest("button"); if(!b) return; state.grade=b.dataset.g; renderFilters(); applyFilter(); q("#bar").scrollIntoView({behavior:"smooth",block:"start"}); };
+q("#counts").onclick=e=>{ const b=e.target.closest("button"); if(!b) return; if(b.dataset.p){ state.paid="paid"; state.grade="all"; } else state.grade=b.dataset.g; renderFilters(); applyFilter(); q("#bar").scrollIntoView({behavior:"smooth",block:"start"}); };
 const toContact=()=>q("#contribs").scrollIntoView({behavior:"smooth",block:"start"});
 q("#fab").onclick=toContact; q("#call").onclick=toContact;
 q("#zones").onclick=e=>{ const b=e.target.closest(".zone"); if(!b) return; state.zone = state.zone===b.dataset.z ? "all" : b.dataset.z; applyFilter(); fitView(); };
